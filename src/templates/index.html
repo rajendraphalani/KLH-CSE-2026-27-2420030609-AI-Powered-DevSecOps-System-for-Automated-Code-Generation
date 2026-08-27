@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI-Powered DevSecOps</title>
+</head>
+
+<body>
+
+    <h1>AI-Powered DevSecOps System</h1>
+
+    <h2>Enter Your Requirement</h2>
+
+    <form method="POST">
+
+        <textarea
+            name="requirement"
+            rows="6"
+            cols="70"
+            placeholder="Example: Create a Python calculator"
+            required></textarea>
+
+        <br><br>
+
+        <button type="submit">Generate Code</button>
+
+    </form>
+
+    {% if generated_code %}
+
+        <h2>Generated Code</h2>
+
+        <pre>{{ generated_code }}</pre>
+
+    {% endif %}
+
+</body>
+</html>
